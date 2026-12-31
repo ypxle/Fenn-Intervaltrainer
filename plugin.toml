@@ -1,0 +1,9 @@
+id          = "ear-trainer"
+name        = "Ear Trainer"
+icon        = "ear"
+size        = "wide"
+mode        = "live"
+run         = ["python", "main.py"]
+page_size   = [568, 330]
+description = "Guess intervals and chords by ear, then see the name and how to recognise it."
+version     = "1.0.0"
